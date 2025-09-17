@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Studio",
+  "description": "An application to generate and edit images using the powerful Nano Banana (gemini-2.5-flash-image-preview) model. Upload an image and provide a prompt to edit it, or just provide a prompt to generate a new image from scratch.",
+  "requestFramePermissions": []
+}
